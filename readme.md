@@ -36,6 +36,15 @@ This is the Order Price off JLC:
 
 ![jlc price](https://cdn.hackclub.com/01a22802-db85-7010-84a4-7480e3152a50/screenshot-2026-11-29-165148.png)
 
+# Assembly
+
+- Bend your diodes into the holes solder them
+- Solder the LEDs Leg by leg or do it the lazy way with a stencil
+- Clik the switches into the holes or solder one leg and try until it looks straight
+- Solder the Pi Pico
+- Install Micro Python from adafruit
+- pull the firmware files on to the pi like a usb stick
+
 # BOM
 
 24x SK6812 Mini E LED | You can order 100 here: [ali](https://a.aliexpress.com/_EzjayyQ)
