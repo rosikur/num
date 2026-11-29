@@ -21,6 +21,8 @@ This is the PCB:
 
 ![pcb in kicad](https://cdn.hackclub.com/01a227fe-cac3-72e3-b1e1-0ab5c47cc4d2/image.png)
 
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2Frosikur%2Fnum%2Ftree%2Fmain%2FPCB)
+
 The PCB runs off an Pi Pico (I'm Using a clone with USB c for less Headache) to run the code the Pi must run Micropython by adafruit.
 As switches I recommend using the ones with 3 legs as its a headache to make it centered trust me i soldered it for 3 hours and im Still not done.
 For the Matrix to work you need switches. We're using 1N4148 Diodes as I alr got like 200.
