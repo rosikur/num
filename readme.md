@@ -53,10 +53,15 @@ This is the Order Price off JLC:
 
 # BOM
 
-| Quantity | Component | Notes |
-| ---: | --- | --- |
-| 24 | SK6812 Mini E LED | [Order 100 from AliExpress](https://a.aliexpress.com/_EzjayyQ) |
-| 21 | MX style switches | [Order from AliExpress](https://a.aliexpress.com/_EvTeyjk) |
-| 21 | 1N4148 diodes | [Order from AliExpress](https://a.aliexpress.com/_EJV2qVC) |
-| 21 | MX style keycaps | Source locally or order elsewhere |
-| 1 | PCB | Order from JLCPCB |
+| Quantity | Component | Est. price | Notes |
+| ---: | --- | ---: | --- |
+| 24 | SK6812 Mini E LEDs | $4.32 | [Order 100 from AliExpress](https://a.aliexpress.com/_EzjayyQ) |
+| 21 | MX style switches | $7.35 | [Order from AliExpress](https://a.aliexpress.com/_EvTeyjk) |
+| 21 | 1N4148 diodes | $0.42 | [Order from AliExpress](https://a.aliexpress.com/_EJV2qVC) |
+| 21 | MX style keycaps | $4.20 | Source locally or order elsewhere |
+| 1 | PCB | $5.00 | Order from JLCPCB |
+| 1 | Raspberry Pi Pico or compatible clone | $4.00 | USB-C clone recommended |
+|  | **TOTAL** | **$25.29** | Excluding shipping and tax |
+
+Estimated components subtotal: **$25.29 USD** (excluding shipping and tax).  
+Machine-readable BOM: [bom.csv](bom.csv)
