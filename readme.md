@@ -53,12 +53,10 @@ This is the Order Price off JLC:
 
 # BOM
 
-24x SK6812 Mini E LED | You can order 100 here: [ali](https://a.aliexpress.com/_EzjayyQ)
-
-21x MX Style Switches | Order here [ali](https://a.aliexpress.com/_EvTeyjk)
-
-21x 1N4148 Diodes | Order here [ali](https://a.aliexpress.com/_EJV2qVC)
-
-21x MX Style KeyCaps | Order somewhere i dunno
-
-1x PCB | Order it at JLC
+| Quantity | Component | Notes |
+| ---: | --- | --- |
+| 24 | SK6812 Mini E LED | [Order 100 from AliExpress](https://a.aliexpress.com/_EzjayyQ) |
+| 21 | MX style switches | [Order from AliExpress](https://a.aliexpress.com/_EvTeyjk) |
+| 21 | 1N4148 diodes | [Order from AliExpress](https://a.aliexpress.com/_EJV2qVC) |
+| 21 | MX style keycaps | Source locally or order elsewhere |
+| 1 | PCB | Order from JLCPCB |
