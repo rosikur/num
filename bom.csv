@@ -3,6 +3,6 @@ Quantity,Component,Estimated Unit Price USD,Estimated Total USD,Source or Notes
 21,MX-style switches,0.35,7.35,AliExpress
 21,1N4148 diodes,0.02,0.42,AliExpress
 21,MX-style keycaps,0.20,4.20,Local or unspecified source
-1,Custom PCB,5.00,5.00,JLCPCB
+1,Custom PCB,30.00,30.00,JLCPCB
 1,Raspberry Pi Pico or compatible clone,4.00,4.00,Adafruit MicroPython-compatible board
-TOTAL,,,25.29,Excluding shipping and tax
+TOTAL,,,50.29,Excluding shipping and tax
