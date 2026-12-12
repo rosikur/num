@@ -45,6 +45,12 @@ This is the Order Price off JLC:
 - Install Micro Python from adafruit
 - pull the firmware files on to the pi like a usb stick
 
+## Case
+
+- 3d Print it
+- Screw it in
+  thats it
+
 # BOM
 
 24x SK6812 Mini E LED | You can order 100 here: [ali](https://a.aliexpress.com/_EzjayyQ)
